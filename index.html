@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍅 ポモドーロタイマー | 集中力向上・生産性アップ</title>
+    <meta name="description" content="美しいWebベースのポモドーロタイマー。25分の集中作業と5分の休憩で生産性を向上させましょう。カスタマイズ可能な時間設定、視覚的進捗表示、通知機能付き。">
+    <meta name="keywords" content="ポモドーロ,タイマー,集中,生産性,時間管理,作業効率,休憩,フォーカス">
+    <meta name="author" content="Pomodoro Timer App">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pomodoro-timer-jp.windsurf.build/">
+    <meta property="og:title" content="🍅 ポモドーロタイマー | 集中力向上・生産性アップ">
+    <meta property="og:description" content="美しいWebベースのポモドーロタイマー。25分の集中作業と5分の休憩で生産性を向上させましょう。カスタマイズ可能な時間設定、視覚的進捗表示、通知機能付き。">
+    <meta property="og:image" content="https://pomodoro-timer-jp.windsurf.build/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:site_name" content="ポモドーロタイマー">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://pomodoro-timer-jp.windsurf.build/">
+    <meta property="twitter:title" content="🍅 ポモドーロタイマー | 集中力向上・生産性アップ">
+    <meta property="twitter:description" content="美しいWebベースのポモドーロタイマー。25分の集中作業と5分の休憩で生産性を向上させましょう。カスタマイズ可能な時間設定、視覚的進捗表示、通知機能付き。">
+    <meta property="twitter:image" content="https://pomodoro-timer-jp.windsurf.build/og-image.png">
+    
+    <!-- Additional Meta Tags -->
+    <meta name="theme-color" content="#ef4444">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="ポモドーロタイマー">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍅</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍅</text></svg>">
+    
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍅 ポモドーロタイマー</h1>
+        </header>
+        
+        <main class="timer-container">
+            <div class="timer-card">
+                <div class="session-info">
+                    <h2 id="session-type">作業時間</h2>
+                    <div class="session-counter">
+                        セッション: <span id="session-count">1</span>
+                    </div>
+                </div>
+                
+                <div class="timer-display">
+                    <div class="time-circle">
+                        <svg class="progress-ring" width="300" height="300">
+                            <circle
+                                class="progress-ring-background"
+                                stroke="#e5e7eb"
+                                stroke-width="8"
+                                fill="transparent"
+                                r="140"
+                                cx="150"
+                                cy="150"/>
+                            <circle
+                                class="progress-ring-progress"
+                                stroke="#ef4444"
+                                stroke-width="8"
+                                fill="transparent"
+                                r="140"
+                                cx="150"
+                                cy="150"
+                                stroke-dasharray="879.646"
+                                stroke-dashoffset="0"
+                                transform="rotate(-90 150 150)"/>
+                        </svg>
+                        <div class="time-text">
+                            <span id="time-display">25:00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button id="start-pause-btn" class="btn btn-primary">
+                        <span id="btn-text">開始</span>
+                    </button>
+                    <button id="reset-btn" class="btn btn-secondary">
+                        リセット
+                    </button>
+                </div>
+                
+                <div class="settings">
+                    <div class="setting-group">
+                        <label for="work-time">作業時間 (分)</label>
+                        <input type="number" id="work-time" value="25" min="1" max="60">
+                    </div>
+                    <div class="setting-group">
+                        <label for="short-break">短い休憩 (分)</label>
+                        <input type="number" id="short-break" value="5" min="1" max="30">
+                    </div>
+                    <div class="setting-group">
+                        <label for="long-break">長い休憩 (分)</label>
+                        <input type="number" id="long-break" value="15" min="1" max="60">
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>集中して作業し、適度に休憩を取りましょう！</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

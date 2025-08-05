@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1200px;
+            height: 630px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            overflow: hidden;
+        }
+        
+        .container {
+            text-align: center;
+            max-width: 900px;
+            padding: 60px;
+        }
+        
+        .tomato {
+            font-size: 120px;
+            margin-bottom: 30px;
+            display: block;
+        }
+        
+        .title {
+            font-size: 64px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        
+        .subtitle {
+            font-size: 32px;
+            font-weight: 400;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 40px;
+        }
+        
+        .feature {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 500;
+        }
+        
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .timer-demo {
+            position: absolute;
+            top: 50px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border: 8px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            font-weight: 700;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <span class="tomato">🍅</span>
+        <h1 class="title">ポモドーロタイマー</h1>
+        <p class="subtitle">集中力向上・生産性アップ</p>
+        
+        <div class="features">
+            <div class="feature">
+                <span class="feature-icon">⏰</span>
+                25分集中
+            </div>
+            <div class="feature">
+                <span class="feature-icon">☕</span>
+                5分休憩
+            </div>
+            <div class="feature">
+                <span class="feature-icon">📱</span>
+                モバイル対応
+            </div>
+        </div>
+    </div>
+    
+    <div class="timer-demo">
+        25:00
+    </div>
+</body>
+</html>
